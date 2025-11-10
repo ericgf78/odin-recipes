@@ -1,0 +1,1 @@
+This website is the first project in my programming journey. The goal is to create a cooking recipes website with a few pages in HTML.
