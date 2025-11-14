@@ -19,8 +19,8 @@ body {
 
 .menu {
     background-color: #ebebeb;
-    padding: 80px;
-    margin: 40px 400px;
+    padding: 40px 40px;
+    margin: 40px 700px;
     display: block;
 }
 
@@ -64,6 +64,8 @@ img {
 .ingredientscentered {
         display: flex;
         justify-content: center;
+        padding: 0px 400px;
+        
 }
 
 .olspecs {
@@ -85,11 +87,12 @@ ol li {
 
 p {
     font-size: 20px;
+    
 }
 
 .button {
     margin: 60px;
-    background-color: #00ffcc;
+    background-color: #ffcc00;
     display: inline-block;
     padding: 20px;
     font-size: 20px;
